@@ -22,6 +22,10 @@ class FilterTests(unittest.TestCase):
                      'Bounty proposal', 'Deposit required', 'Prize pool'):
             self.assertIsNone(screen(issue(body=body)))
 
+    def test_applicant_requests(self):
+        for title in ("[Bounty] Docs $50 proposal", "[BOUNTY CLAIM] Translation US$50"):
+            self.assertIsNone(screen(issue(title=title)))
+
     def test_repost(self):
         self.assertIsNone(screen(issue(title='Bounty $75: other/project#12')))
 

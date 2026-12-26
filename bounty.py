@@ -33,6 +33,8 @@ def screen(item, minimum=40, maximum=80):
         return None
     title = ' '.join(item['title'].split())
     # Reposts often advertise another repository's issue, already claimed elsewhere.
+    if re.search(r'\b(proposal|bounty claim|request for funding)\b', title, re.I):
+        return None
     if re.search(r'[\w.-]+/[\w.-]+#\d+', title):
         return None
     body = item.get('body') or ''
