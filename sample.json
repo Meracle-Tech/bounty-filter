@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "title": "Bounty $50 for a CSV export fix",
+      "body": "AI-assisted work allowed with review.",
+      "state": "open",
+      "author_association": "MEMBER",
+      "html_url": "https://github.com/example/demo/issues/1"
+    },
+    {
+      "title": "Bounty $70 for a parser",
+      "body": "Entry fee required.",
+      "state": "open",
+      "html_url": "https://github.com/example/demo/issues/2"
+    }
+  ]
+}
